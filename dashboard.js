@@ -27,20 +27,61 @@ const views = {
             <div class="bento-card fade-up" style="grid-column: span 2; grid-row: span 2; display: flex; flex-direction: column;">
                 <h4>Active Personnel Overview</h4>
                 <div class="team-list" style="margin-top: 15px; display:flex; flex-direction: column; gap: 15px;">
-                    <div style="display:flex; align-items:center; gap:15px;">
-                        <img src="assets/uifaces-popular-avatar (4).webp" style="width:45px; height:45px; border-radius:50%; object-fit:cover; border:2px solid #10b981;">
-                        <div>
-                            <strong>Dr. Emily Chen</strong><br><small style="color:var(--text-muted);">Lead Geneticist</small>
-                        </div>
-                       
-                    </div>
-                    <div style="display:flex; align-items:center; gap:15px;">
-                        <img src="assets/img_team.webp" style="width:45px; height:45px; border-radius:50%; object-fit:cover; border:2px solid #0ea5e9;">
-                        <div>
-                            <strong>Julian Thorne</strong><br><small style="color:var(--text-muted);">Neural Architect</small>
-                        </div>
-                     
-                    </div>
+                  <div style="display:flex; flex-direction:column; gap:15px;">
+
+    <!-- Row 1 -->
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+        
+        <div style="display:flex; align-items:center; gap:10px;">
+            <img src="assets/uifaces-popular-avatar (4).webp"
+                 style="width:45px; height:45px; border-radius:50%; object-fit:cover; border:2px solid #10b981;">
+            
+            <div>
+                <strong>Dr. Emily Chen</strong><br>
+                <small style="color:var(--text-muted);">Lead Geneticist</small>
+            </div>
+        </div>
+
+        <div style="display:flex; align-items:center; gap:10px;">
+            <p class="tag tag-active" style="margin:0;">Active</p>
+            <a href="404.html" class="report-btn">Report</a>
+        </div>
+
+    </div>
+
+  <!-- Row 2 -->
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+        
+        <div style="display:flex; align-items:center; gap:10px;">
+            <img src="assets/img_team.webp"
+                 style="width:45px; height:45px; border-radius:50%; object-fit:cover; border:2px solid #10b981;">
+            
+            <div>
+                <strong>Julian Thorne</strong><br>
+                <small style="color:var(--text-muted);">Neural Architect</small>
+            </div>
+        </div>
+
+        <div style="display:flex; align-items:center; gap:10px;">
+            <p class="tag tag-active" style="margin:0;">Active</p>
+            <a href="404.html" class="report-btn">Report</a>
+        </div>
+
+    </div>
+
+
+   
+   
+
+</div>
+
+        <div>
+            <!-- Empty right side for alignment consistency -->
+        </div>
+
+    </div>
+
+</div>
                 </div>
             </div>
         </div>`,
